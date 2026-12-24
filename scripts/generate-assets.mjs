@@ -84,15 +84,15 @@ h1 .red { color: #D93025; display: block; margin-top: 8px; }
   <div class="left">
     <div class="top">
       <div class="logo">НЕТ<span>+</span></div>
-      <div class="badge">0 ТРЕКИНГА · 100% МИРНО</div>
+      <div class="badge">VOSSTANIE.COM</div>
     </div>
     <div>
-      <h1>Диктатура держится на согласии.<span class="red">Забери своё.</span></h1>
-      <p class="sub">10 безопасных действий, которые каждый день лишают беззаконие опоры.</p>
+      <h1>Диктатура держится<span class="red">на согласии.</span></h1>
+      <p class="sub">Девять мирных действий, которые лишают систему денег, исполнителей и контроля.</p>
     </div>
     <div class="foot">
-      <span>VOSSTANIE.COM</span>
-      <span class="tag">3,5% · 10 ШАГОВ</span>
+      <span>3,5% ПОРОГ ПЕРЕМЕН</span>
+      <span class="tag">9 ДЕЙСТВИЙ</span>
     </div>
   </div>
   <div class="right">
