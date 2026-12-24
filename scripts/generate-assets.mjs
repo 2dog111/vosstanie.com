@@ -88,11 +88,11 @@ h1 .red { color: #D93025; display: block; margin-top: 8px; }
     </div>
     <div>
       <h1>Диктатура держится<span class="red">на согласии.</span></h1>
-      <p class="sub">Девять мирных действий, которые лишают систему денег, исполнителей и контроля.</p>
+      <p class="sub">Мирные действия, которые лишают систему денег, исполнителей и контроля.</p>
     </div>
     <div class="foot">
       <span>3,5% ПОРОГ ПЕРЕМЕН</span>
-      <span class="tag">9 ДЕЙСТВИЙ</span>
+      <span class="tag">МИРНЫЕ ДЕЙСТВИЯ</span>
     </div>
   </div>
   <div class="right">
@@ -175,7 +175,6 @@ body {
   <div class="frame">
     <div class="top">
       <span>МИРНОЕ НЕПОВИНОВЕНИЕ</span>
-      <span>№ ${q.num}</span>
     </div>
     <div>
       <p class="quote">«${q.text}»</p>

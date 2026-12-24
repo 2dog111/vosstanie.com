@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>НЕТ+ — Диктатура держится на согласии</title>
-<meta name="description" content="Девять мирных действий, которые лишают систему денег, исполнителей и контроля — без митингов и лишнего риска.">
+<meta name="description" content="Мирные действия, которые лишают систему денег, исполнителей и контроля — без митингов и лишнего риска.">
 <link rel="canonical" href="https://vosstanie.com/">
 <meta name="theme-color" content="#F7F6F2">
 <meta name="color-scheme" content="light">
@@ -14,15 +14,15 @@
 <meta property="og:site_name" content="НЕТ+ · vosstanie.com">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:url" content="https://vosstanie.com/">
-<meta property="og:title" content="Диктатура держится на согласии — 9 мирных действий">
-<meta property="og:description" content="Девять мирных действий, которые лишают систему денег, исполнителей и контроля — без митингов и лишнего риска.">
+<meta property="og:title" content="Диктатура держится на согласии — мирные действия">
+<meta property="og:description" content="Мирные действия, которые лишают систему денег, исполнителей и контроля — без митингов и лишнего риска.">
 <meta property="og:image" content="https://vosstanie.com/og-cover.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Диктатура держится на согласии — 9 мирных действий">
-<meta name="twitter:description" content="Девять мирных действий, которые лишают систему денег, исполнителей и контроля — без митингов и лишнего риска.">
+<meta name="twitter:title" content="Диктатура держится на согласии — мирные действия">
+<meta name="twitter:description" content="Мирные действия, которые лишают систему денег, исполнителей и контроля — без митингов и лишнего риска.">
 <meta name="twitter:image" content="https://vosstanie.com/og-cover.png">
 
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
@@ -240,32 +240,31 @@ button, input {
 }
 
 .hero-aside {
-  display: grid;
-  grid-template-rows: 1fr 1fr;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   min-width: 0;
 }
 
 .aside-cell {
-  padding: clamp(20px, 2.8vw, 34px) clamp(20px, 3vw, 36px);
+  padding: clamp(24px, 3.2vw, 44px) clamp(20px, 3vw, 40px);
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
-.aside-cell + .aside-cell { border-top: var(--border); }
 
 .stat-num {
   margin: 0;
-  font-size: clamp(44px, 4.4vw, 62px);
+  font-size: clamp(52px, 5vw, 76px);
   font-weight: 900;
   line-height: 0.96;
   letter-spacing: -0.04em;
   font-variant-numeric: tabular-nums;
 }
-.stat-num.accent { color: var(--accent); }
 
 .stat-desc {
-  margin: 10px 0 0;
-  font-size: 16px;
+  margin: 12px 0 0;
+  font-size: 17px;
   line-height: 1.45;
   color: var(--muted);
   max-width: 28ch;
@@ -344,53 +343,6 @@ button, input {
 .idea-card.is-span-full { grid-column: 1 / -1; }
 .idea-card.is-span-full .card-body,
 .idea-card.is-span-full .card-warn { max-width: 72ch; }
-.idea-card.is-span-full .card-toggle { max-width: 420px; }
-
-.card-meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 14px;
-}
-
-.card-num {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 36px;
-  height: 30px;
-  padding: 0 8px;
-  border: var(--border);
-  font-size: 14px;
-  font-weight: 900;
-  font-variant-numeric: tabular-nums;
-}
-
-.risk-tag {
-  display: inline-flex;
-  align-items: center;
-  min-height: 30px;
-  padding: 2px 10px;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  border: var(--border);
-}
-.risk-tag.risk-min {
-  background: var(--bg);
-  color: var(--ink);
-}
-.risk-tag.risk-low {
-  background: var(--ink);
-  color: var(--bg);
-}
-.risk-tag.risk-med {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: var(--white);
-}
 
 .card-title {
   margin: 0;
@@ -402,7 +354,7 @@ button, input {
 }
 
 .card-body {
-  margin: 14px 0 0;
+  margin: 12px 0 0;
   font-size: 18px;
   line-height: 1.55;
   color: var(--ink);
@@ -419,64 +371,6 @@ button, input {
 .card-warn strong {
   color: var(--accent);
   font-weight: 800;
-}
-
-.card-actions {
-  margin-top: auto;
-  padding-top: 20px;
-}
-
-.card-toggle {
-  width: 100%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  min-height: 46px;
-  padding: 10px 16px;
-  border: var(--border);
-  background: transparent;
-  font-size: 15px;
-  font-weight: 800;
-  text-align: left;
-  cursor: pointer;
-  transition: background-color 150ms var(--ease-out), color 150ms var(--ease-out), transform 140ms var(--ease-out);
-}
-.card-toggle:active { transform: scale(0.985); }
-.card-toggle[aria-expanded="true"] {
-  background: var(--ink);
-  color: var(--bg);
-}
-@media (hover: hover) and (pointer: fine) {
-  .card-toggle:hover:not([aria-expanded="true"]) {
-    background: var(--ink);
-    color: var(--bg);
-  }
-}
-
-.card-toggle .toggle-arrow {
-  flex-shrink: 0;
-  transition: transform 200ms var(--ease-out);
-}
-.card-toggle[aria-expanded="true"] .toggle-arrow {
-  transform: rotate(90deg);
-}
-
-.card-details {
-  margin-top: 14px;
-  padding: 16px 18px;
-  border: var(--border);
-  background: var(--white);
-}
-.card-details[hidden] { display: none; }
-
-.step-list {
-  margin: 0;
-  padding: 0 0 0 20px;
-  display: grid;
-  gap: 8px;
-  font-size: 16px;
-  line-height: 1.5;
 }
 
 /* Buttons */
@@ -801,8 +695,6 @@ button, input {
   .shell { border-left: 0; border-right: 0; }
   .hero-grid { grid-template-columns: minmax(0, 1fr); }
   .hero-main { border-right: 0; border-bottom: var(--border); }
-  .hero-aside { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
-  .aside-cell + .aside-cell { border-top: 0; border-left: var(--border); }
   .ideas-grid,
   .quotes-grid,
   .maker-grid { grid-template-columns: minmax(0, 1fr); }
@@ -816,30 +708,28 @@ button, input {
   .hero-main { padding: 24px 16px; }
   .hero-title { font-size: clamp(34px, 9.5vw, 44px); }
   .hero-sub { font-size: 17px; margin-top: 14px; }
-  .hero-aside { grid-template-columns: 1fr; }
-  .aside-cell + .aside-cell { border-left: 0; border-top: var(--border); }
   .filter-bar { display: grid; grid-template-columns: 1fr 1fr; }
   .filter-btn {
     border-bottom: var(--border);
-    justify-content: space-between;
+    justify-content: center;
     padding: 10px 14px;
     font-size: 13px;
   }
   .filter-btn:nth-child(even) { border-right: 0; }
-  .filter-status { grid-column: 1 / -1; margin-left: 0; padding: 10px 14px; }
+  .filter-btn:nth-last-child(-n+2) { border-bottom: 0; }
   .cta-row { flex-direction: column; }
   .cta-row .btn { width: 100%; }
 }
 </style>
 </head>
 <body id="top">
-<a class="skip-link" href="#ideas">Перейти к 9 действиям</a>
+<a class="skip-link" href="#ideas">Перейти к действиям</a>
 
 <div class="shell">
   <header class="topbar">
     <a class="brand" href="#top" aria-label="НЕТ+ — наверх">НЕТ<span class="plus">+</span></a>
     <nav class="topbar-nav" aria-label="Навигация">
-      <a class="nav-jump" href="#ideas">9 действий ↓</a>
+      <a class="nav-jump" href="#ideas">Действия ↓</a>
       <a class="nav-jump" href="#share">Карточки</a>
     </nav>
   </header>
@@ -848,246 +738,71 @@ button, input {
     <section class="hero-grid" aria-labelledby="hero-heading">
       <div class="hero-main">
         <h1 class="hero-title" id="hero-heading">Диктатура держится <span class="accent">на&nbsp;согласии.</span></h1>
-        <p class="hero-sub">Девять мирных действий, которые лишают систему денег, исполнителей и контроля — без митингов и лишнего риска.</p>
+        <p class="hero-sub">Мирные действия, которые лишают систему денег, исполнителей и контроля — без митингов и лишнего риска.</p>
       </div>
 
-      <aside class="hero-aside" aria-label="Ключевые цифры">
+      <aside class="hero-aside" aria-label="Ключевой порог">
         <div class="aside-cell">
           <p class="stat-num">3,5%</p>
           <p class="stat-desc">Доля мирных участников, при которой власть теряет контроль</p>
         </div>
-        <div class="aside-cell">
-          <p class="stat-num accent">9</p>
-          <p class="stat-desc">Способов действовать каждый день — от быта до рабочего места</p>
-        </div>
       </aside>
     </section>
 
-    <section id="ideas" aria-label="Девять мирных действий">
+    <section id="ideas" aria-label="Мирные действия">
       <div class="filter-bar" role="group" aria-label="Фильтр по уровню риска">
-        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">
-          <span>Все</span><span class="count">9</span>
-        </button>
-        <button type="button" class="filter-btn" data-filter="minimal" aria-pressed="false">
-          <span>Минимальный</span><span class="count">3</span>
-        </button>
-        <button type="button" class="filter-btn" data-filter="low" aria-pressed="false">
-          <span>Низкий</span><span class="count">5</span>
-        </button>
-        <button type="button" class="filter-btn" data-filter="medium" aria-pressed="false">
-          <span>Средний</span><span class="count">4</span>
-        </button>
-        <div class="filter-status" id="filter-status" aria-live="polite">Показано: 9 из 9</div>
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Все</button>
+        <button type="button" class="filter-btn" data-filter="minimal" aria-pressed="false">Минимальный</button>
+        <button type="button" class="filter-btn" data-filter="low" aria-pressed="false">Низкий</button>
+        <button type="button" class="filter-btn" data-filter="medium" aria-pressed="false">Средний</button>
       </div>
 
       <div class="ideas-grid" id="ideas-grid">
-        <!-- 01 -->
-        <article class="idea-card" id="idea-01" data-risk="minimal">
-          <div class="card-meta">
-            <span class="card-num">01</span>
-            <span class="risk-tag risk-min">Минимальный риск</span>
-          </div>
+        <article class="idea-card" id="idea-buycott" data-risk="minimal">
           <h2 class="card-title">Голосование рублём: круг своих</h2>
           <p class="card-body">Любой режим живёт на налоги и оборот компаний, которые его обслуживают. Перестаньте покупать товары, подписки и сервисы провластных сетей и переведите повседневные траты в независимый малый бизнес, локальные мастерские и частные проекты.</p>
-          <div class="card-actions">
-            <button type="button" class="card-toggle" aria-expanded="false" aria-controls="details-01">
-              <span>Как делать</span>
-              <svg class="toggle-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3l6 5-6 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></svg>
-            </button>
-          </div>
-          <div class="card-details" id="details-01" hidden>
-            <ol class="step-list">
-              <li>Выпишите 5 регулярных статей расхода: продукты, кофе, книги, ремонт, подписки.</li>
-              <li>Замените аффилированные сети и пропагандистские сервисы на независимых поставщиков.</li>
-              <li>Делитесь проверенными точками с соседями и друзьями — личная рекомендация работает лучше рекламы.</li>
-            </ol>
-          </div>
         </article>
 
-        <!-- 02 -->
-        <article class="idea-card" id="idea-02" data-risk="minimal">
-          <div class="card-meta">
-            <span class="card-num">02</span>
-            <span class="risk-tag risk-min">Минимальный риск</span>
-          </div>
+        <article class="idea-card" id="idea-neighbors" data-risk="minimal">
           <h2 class="card-title">Соседская взаимопомощь</h2>
           <p class="card-body">Власть сильна, пока люди боятся друг друга и не знают соседей по подъезду. Не начинайте с политики — начните с быта: обмен вещами и инструментом, помощь пожилым, книжный клуб, рабочий чат коллег. Горизонтальные связи на доверии нельзя закрыть приказом.</p>
-          <div class="card-actions">
-            <button type="button" class="card-toggle" aria-expanded="false" aria-controls="details-02">
-              <span>Как делать</span>
-              <svg class="toggle-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3l6 5-6 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></svg>
-            </button>
-          </div>
-          <div class="card-details" id="details-02" hidden>
-            <ol class="step-list">
-              <li>Сделайте общий чат подъезда или профессии для бытовых и рабочих вопросов.</li>
-              <li>Предложите простую пользу: одолжить инструмент, подвезти продукты, помочь с настройкой телефона.</li>
-              <li>Поддерживайте регулярный контакт — из знакомых людей при необходимости быстро складывается взаимовыручка.</li>
-            </ol>
-          </div>
         </article>
 
-        <!-- 03 -->
-        <article class="idea-card" id="idea-03" data-risk="minimal low">
-          <div class="card-meta">
-            <span class="card-num">03</span>
-            <span class="risk-tag risk-min">Минимальный–Низкий</span>
-          </div>
+        <article class="idea-card" id="idea-symbol" data-risk="minimal low">
           <h2 class="card-title">Открытый знак и незавершённый слоган</h2>
           <p class="card-body">Пропаганда убеждает каждого, что он в меньшинстве. Простой законный знак — сочетание цветов, значок или формула «НЕТ+ …», куда каждый дописывает своё слово, — разрушает иллюзию всеобщего согласия. Чем проще повторить знак от руки, тем быстрее он расходится.</p>
-          <div class="card-actions">
-            <button type="button" class="card-toggle" aria-expanded="false" aria-controls="details-03">
-              <span>Как делать</span>
-              <svg class="toggle-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3l6 5-6 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></svg>
-            </button>
-          </div>
-          <div class="card-details" id="details-03" hidden>
-            <ol class="step-list">
-              <li>Выберите форму, которую нельзя формально запретить: бытовые цвета, короткая надпись, цитата.</li>
-              <li>Оставьте слоган открытым, чтобы люди подставляли собственные проблемы — от цензуры до разбитых дорог.</li>
-              <li>Соберите свой вариант ниже в <a href="#poster-maker">конструкторе «НЕТ+»</a> и отправьте картинкой в личный чат.</li>
-            </ol>
-          </div>
         </article>
 
-        <!-- 04 -->
-        <article class="idea-card" id="idea-04" data-risk="low">
-          <div class="card-meta">
-            <span class="card-num">04</span>
-            <span class="risk-tag risk-low">Низкий риск</span>
-          </div>
+        <article class="idea-card" id="idea-dilemma" data-risk="low">
           <h2 class="card-title">Акции-дилеммы: юмор в рамках закона</h2>
           <p class="card-body">Силовики умеют разгонять толпу, но теряются перед формально законным и смешным действием. Акция-дилемма ставит чиновников в вилку: накажут — станут посмешищем, проигнорируют — покажут бессилие. Цветы в яме на дороге или вечерний звон посудой из окон доступны любому человеку.</p>
-          <div class="card-actions">
-            <button type="button" class="card-toggle" aria-expanded="false" aria-controls="details-04">
-              <span>Как делать</span>
-              <svg class="toggle-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3l6 5-6 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></svg>
-            </button>
-          </div>
-          <div class="card-details" id="details-04" hidden>
-            <ol class="step-list">
-              <li>Берите действие, которое выглядит как обычная бытовая забота или прогулка.</li>
-              <li>Закладывайте очевидный контраст, который считывается с одного фото без объяснений.</li>
-              <li>Проверьте вилку: запрет выглядит нелепо, а игнорирование оставляет проблему на виду.</li>
-            </ol>
-          </div>
         </article>
 
-        <!-- 05 -->
-        <article class="idea-card" id="idea-05" data-risk="low">
-          <div class="card-meta">
-            <span class="card-num">05</span>
-            <span class="risk-tag risk-low">Низкий риск</span>
-          </div>
+        <article class="idea-card" id="idea-silent" data-risk="low">
           <h2 class="card-title">Тихая забастовка и день пустых улиц</h2>
           <p class="card-body">Нельзя арестовать людей за то, что они остались дома. В заранее выбранное окно горожане не выходят на улицу, откладывают покупки и закрывают частные точки. Пустой город в будний день сразу бьёт и по выручке, и по картинке контроля.</p>
-          <div class="card-actions">
-            <button type="button" class="card-toggle" aria-expanded="false" aria-controls="details-05">
-              <span>Как делать</span>
-              <svg class="toggle-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3l6 5-6 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></svg>
-            </button>
-          </div>
-          <div class="card-details" id="details-05" hidden>
-            <ol class="step-list">
-              <li>Договаривайтесь о понятном интервале, например с 10:00 до 16:00 — так проще присоединиться семьям.</li>
-              <li>Купите продукты и лекарства заранее, чтобы в день тишины не делать ни одной покупки.</li>
-              <li>Малому бизнесу достаточно повесить нейтральную табличку «Технический день» или «Учёт».</li>
-            </ol>
-          </div>
         </article>
 
-        <!-- 06 -->
-        <article class="idea-card" id="idea-06" data-risk="low medium">
-          <div class="card-meta">
-            <span class="card-num">06</span>
-            <span class="risk-tag risk-low">Низкий–Средний</span>
-          </div>
+        <article class="idea-card" id="idea-work-to-rule" data-risk="low medium">
           <h2 class="card-title">Работа строго по инструкции</h2>
           <p class="card-body">Вертикаль работает быстро только потому, что исполнители сами закрывают дыры в её приказах. Если вы работаете в госсекторе или подконтрольной структуре, перестаньте ускорять произвол: просите письменные распоряжения, проверяйте каждый пункт регламента и не проявляйте сверхусердия.</p>
-          <div class="card-actions">
-            <button type="button" class="card-toggle" aria-expanded="false" aria-controls="details-06">
-              <span>Как делать</span>
-              <svg class="toggle-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3l6 5-6 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></svg>
-            </button>
-          </div>
-          <div class="card-details" id="details-06" hidden>
-            <ol class="step-list">
-              <li>На устные сомнительные поручения вежливо запрашивайте письменное распоряжение со ссылкой на норму.</li>
-              <li>Соблюдайте все обязательные сроки, проверки и согласования до последней запятой.</li>
-              <li>Замедляйте бюрократическое давление сверху, но не создавайте проблем обычным гражданам.</li>
-            </ol>
-          </div>
         </article>
 
-        <!-- 07 -->
-        <article class="idea-card" id="idea-07" data-risk="low medium">
-          <div class="card-meta">
-            <span class="card-num">07</span>
-            <span class="risk-tag risk-low">Низкий–Средний</span>
-          </div>
+        <article class="idea-card" id="idea-paper-wall" data-risk="low medium">
           <h2 class="card-title">Бумажная стена: перегрузка бюрократии</h2>
           <p class="card-body">Чиновники рассчитывают, что граждане промолчат. На каждый факт коррупции, цензуры или бездействия подавайте короткие юридически точные жалобы и запросы на разъяснение. Поток законных обращений сжигает рабочее время аппарата и оставляет официальный бумажный след.</p>
-          <div class="card-actions">
-            <button type="button" class="card-toggle" aria-expanded="false" aria-controls="details-07">
-              <span>Как делать</span>
-              <svg class="toggle-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3l6 5-6 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></svg>
-            </button>
-          </div>
-          <div class="card-details" id="details-07" hidden>
-            <ol class="step-list">
-              <li>Фиксируйте факты без эмоций: дата, место, ведомство, номер документа или фото нарушения.</li>
-              <li>Задавайте три конкретных вопроса: на каком основании, кто подписал, в какой срок исправят.</li>
-              <li>На пустую отписку сразу отправляйте жалобу в вышестоящую инстанцию с номером входящего.</li>
-            </ol>
-          </div>
         </article>
 
-        <!-- 08 -->
-        <article class="idea-card" id="idea-08" data-risk="medium">
-          <div class="card-meta">
-            <span class="card-num">08</span>
-            <span class="risk-tag risk-med">Средний риск</span>
-          </div>
+        <article class="idea-card" id="idea-archive" data-risk="medium">
           <h2 class="card-title">Архив фактов: безопасная фиксация</h2>
           <p class="card-body">Безнаказанность держится на том, что нарушения никто не записывает. Спокойно фиксируйте коррупцию, превышение полномочий, фальсификации и порчу среды. Очищайте метаданные файлов, не держите копии в обычной галерее телефона и передавайте материалы редакциям и правозащитникам только по защищённым каналам.</p>
-          <div class="card-actions">
-            <button type="button" class="card-toggle" aria-expanded="false" aria-controls="details-08">
-              <span>Как делать</span>
-              <svg class="toggle-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3l6 5-6 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></svg>
-            </button>
-          </div>
-          <div class="card-details" id="details-08" hidden>
-            <ol class="step-list">
-              <li>Снимайте контекст — адреса, номера документов и машин, не показывая своё лицо, отражения и голос.</li>
-              <li>Удаляйте EXIF-данные (GPS, модель камеры, время) перед публикацией и проверяйте автозагрузку в облако.</li>
-              <li>Передавайте материалы проверенным правозащитникам и редакциям через Signal, Proton или OnionShare.</li>
-            </ol>
-          </div>
         </article>
 
-        <!-- 09 -->
-        <article class="idea-card is-span-full" id="idea-09" data-risk="medium">
-          <div class="card-meta">
-            <span class="card-num">09</span>
-            <span class="risk-tag risk-med">Средний риск</span>
-          </div>
+        <article class="idea-card is-span-full" id="idea-solidarity" data-risk="medium">
           <h2 class="card-title">Тыл и поддержка пострадавших</h2>
           <p class="card-body">Страх работает, пока человек уверен, что останется с системой один на один. Поддерживайте независимых адвокатов, медиа и семьи тех, кто попал под давление: бытовой помощью, работой, оглаской или профессиональной консультацией.</p>
           <div class="card-warn">
             <strong>Безопасность:</strong> в жёстких режимах прямые банковские переводы на оплату протестных штрафов часто преследуются уголовно. Выбирайте бытовую, профессиональную или проверенную правозащитниками помощь.
-          </div>
-          <div class="card-actions">
-            <button type="button" class="card-toggle" aria-expanded="false" aria-controls="details-09">
-              <span>Как делать</span>
-              <svg class="toggle-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 3l6 5-6 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></svg>
-            </button>
-          </div>
-          <div class="card-details" id="details-09" hidden>
-            <ol class="step-list">
-              <li>Помогайте семьям пострадавших в быту: продукты, лекарства, транспорт, помощь с детьми или работой.</li>
-              <li>Подключайте профессию: бесплатные консультации врачей, юристов, психологов, репетиторов, IT-специалистов.</li>
-              <li>Пишите письма и поддерживайте огласку открытых дел — публичность снижает произвол.</li>
-            </ol>
           </div>
         </article>
       </div>
@@ -1181,8 +896,8 @@ button, input {
         <p>Переслать страницу в личный чат</p>
         <div class="share-strip-actions">
           <button type="button" class="btn btn-primary btn-compact" id="copy-dark-social">Скопировать ссылку</button>
-          <a class="btn btn-secondary btn-compact" target="_blank" rel="noopener noreferrer" href="https://t.me/share/url?url=https%3A%2F%2Fvosstanie.com&text=9%20%D0%BC%D0%B8%D1%80%D0%BD%D1%8B%D1%85%20%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D0%B9%20%D0%B1%D0%B5%D0%B7%20%D0%BC%D0%B8%D1%82%D0%B8%D0%BD%D0%B3%D0%BE%D0%B2%20%D0%B8%20%D0%BB%D0%B8%D1%88%D0%BD%D0%B5%D0%B3%D0%BE%20%D1%80%D0%B8%D1%81%D0%BA%D0%B0">Telegram ↗</a>
-          <a class="btn btn-secondary btn-compact" target="_blank" rel="noopener noreferrer" href="https://wa.me/?text=9%20%D0%BC%D0%B8%D1%80%D0%BD%D1%8B%D1%85%20%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D0%B9%20%D0%B1%D0%B5%D0%B7%20%D0%BC%D0%B8%D1%82%D0%B8%D0%BD%D0%B3%D0%BE%D0%B2%20%D0%B8%20%D0%BB%D0%B8%D1%88%D0%BD%D0%B5%D0%B3%D0%BE%20%D1%80%D0%B8%D1%81%D0%BA%D0%B0%3A%20https%3A%2F%2Fvosstanie.com">WhatsApp ↗</a>
+          <a class="btn btn-secondary btn-compact" target="_blank" rel="noopener noreferrer" href="https://t.me/share/url?url=https%3A%2F%2Fvosstanie.com&text=%D0%9C%D0%B8%D1%80%D0%BD%D1%8B%D0%B5%20%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F%20%D0%B1%D0%B5%D0%B7%20%D0%BC%D0%B8%D1%82%D0%B8%D0%BD%D0%B3%D0%BE%D0%B2%20%D0%B8%20%D0%BB%D0%B8%D1%88%D0%BD%D0%B5%D0%B3%D0%BE%20%D1%80%D0%B8%D1%81%D0%BA%D0%B0">Telegram ↗</a>
+          <a class="btn btn-secondary btn-compact" target="_blank" rel="noopener noreferrer" href="https://wa.me/?text=%D0%9C%D0%B8%D1%80%D0%BD%D1%8B%D0%B5%20%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F%20%D0%B1%D0%B5%D0%B7%20%D0%BC%D0%B8%D1%82%D0%B8%D0%BD%D0%B3%D0%BE%D0%B2%20%D0%B8%20%D0%BB%D0%B8%D1%88%D0%BD%D0%B5%D0%B3%D0%BE%20%D1%80%D0%B8%D1%81%D0%BA%D0%B0%3A%20https%3A%2F%2Fvosstanie.com">WhatsApp ↗</a>
         </div>
       </div>
     </section>
@@ -1199,7 +914,7 @@ button, input {
   'use strict';
 
   var SITE_URL = 'https://vosstanie.com';
-  var SHARE_TEXT = '9 мирных действий, которые лишают систему денег, исполнителей и контроля — без митингов и лишнего риска: ' + SITE_URL;
+  var SHARE_TEXT = 'Мирные действия, которые лишают систему денег, исполнителей и контроля — без митингов и лишнего риска: ' + SITE_URL;
 
   function copyText(text) {
     if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -1238,7 +953,14 @@ button, input {
   // Risk filter
   var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
   var cards = Array.prototype.slice.call(document.querySelectorAll('.idea-card'));
-  var filterStatus = document.getElementById('filter-status');
+
+  function syncSpan(list) {
+    cards.forEach(function (c) { c.classList.remove('is-span-full'); });
+    if (list.length % 2 === 1) {
+      list[list.length - 1].classList.add('is-span-full');
+    }
+  }
+  syncSpan(cards);
 
   filterBtns.forEach(function (btn) {
     btn.addEventListener('click', function () {
@@ -1248,27 +970,12 @@ button, input {
         var risks = (card.getAttribute('data-risk') || '').split(/\s+/);
         var match = key === 'all' || risks.indexOf(key) !== -1;
         card.classList.toggle('is-hidden', !match);
-        card.classList.remove('is-span-full');
         if (match) visible.push(card);
       });
-      if (visible.length % 2 === 1) {
-        visible[visible.length - 1].classList.add('is-span-full');
-      }
+      syncSpan(visible);
       filterBtns.forEach(function (b) {
         b.setAttribute('aria-pressed', b.getAttribute('data-filter') === key ? 'true' : 'false');
       });
-      if (filterStatus) filterStatus.textContent = 'Показано: ' + visible.length + ' из ' + cards.length;
-    });
-  });
-
-  // Progressive disclosure
-  Array.prototype.slice.call(document.querySelectorAll('.card-toggle')).forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var panel = document.getElementById(btn.getAttribute('aria-controls'));
-      if (!panel) return;
-      var expanded = btn.getAttribute('aria-expanded') === 'true';
-      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
-      panel.hidden = expanded;
     });
   });
 
@@ -1401,23 +1108,9 @@ button, input {
       var w = cleanWord(wordInput.value);
       var url = SITE_URL + '/#no=' + encodeURIComponent(w);
       try { history.replaceState(null, '', '#no=' + encodeURIComponent(w)); } catch (e) {}
-      copyText('НЕТ+ ' + w + ' — ' + url).then(function () {
-        flashButton(copyPosterLinkBtn, 'Скопировано ✓');
-      });
+      copyText('НЕТ+ ' + w + ' — ' + url);
+      flashButton(copyPosterLinkBtn, 'Скопировано ✓');
     });
-  }
-
-  var ideaMatch = (window.location.hash || '').match(/^#(idea-\d\d)$/);
-  if (ideaMatch) {
-    var targetCard = document.getElementById(ideaMatch[1]);
-    if (targetCard) {
-      var tBtn = targetCard.querySelector('.card-toggle');
-      var tPanel = targetCard.querySelector('.card-details');
-      if (tBtn && tPanel) {
-        tBtn.setAttribute('aria-expanded', 'true');
-        tPanel.hidden = false;
-      }
-    }
   }
 })();
 </script>
