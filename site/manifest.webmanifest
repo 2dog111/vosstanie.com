@@ -1,0 +1,17 @@
+{
+  "name": "НЕТ+ — Мирное неповиновение: 10 безопасных шагов",
+  "short_name": "НЕТ+",
+  "description": "Открытый справочник ненасильственного гражданского сопротивления без регистрации и трекинга.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7F6F2",
+  "theme_color": "#F7F6F2",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

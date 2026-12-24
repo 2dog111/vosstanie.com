@@ -1,0 +1,43 @@
+name: Deploy static site to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Verify zero external trackers and required assets
+        run: |
+          test -f site/index.html
+          test -f site/og-cover.png
+          test -f site/cards/quote-1.png
+          test -f site/cards/quote-2.png
+          test -f site/cards/quote-3.png
+          test -f site/fonts/onest-cyrillic-var.woff2
+          ! grep -Eiq "google-analytics|googletagmanager|mc\.yandex\.ru|facebook\.net|fonts\.googleapis\.com" site/index.html
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "site"
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
