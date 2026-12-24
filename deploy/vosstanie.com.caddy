@@ -1,0 +1,27 @@
+# vosstanie.com — НЕТ+ (статика /var/www/vosstanie.com на mscan, репо 2dog111/vosstanie.com).
+www.vosstanie.com {
+    redir https://vosstanie.com{uri} permanent
+}
+
+vosstanie.com {
+    encode zstd gzip
+
+    root * /var/www/vosstanie.com
+    file_server
+
+    @immutable path /fonts/* /cards/*
+    header @immutable Cache-Control "public, max-age=31536000, immutable"
+
+    @og path /og-cover.png /favicon.svg /manifest.webmanifest
+    header @og Cache-Control "public, max-age=86400"
+
+    @docs path / /index.html /robots.txt /sitemap.xml
+    header @docs Cache-Control "public, max-age=300"
+
+    header {
+        X-Content-Type-Options "nosniff"
+        Referrer-Policy "no-referrer"
+        Permissions-Policy "geolocation=(), microphone=(), camera=(), interest-cohort=()"
+        X-Frame-Options "SAMEORIGIN"
+    }
+}

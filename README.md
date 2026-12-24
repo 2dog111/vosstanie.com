@@ -15,16 +15,21 @@
    - **Тёмный шеринг (Dark Social)**: 3 готовые квадратные PNG-карточки `1080×1080` без адреса сайта (`site/cards/quote-1..3.png`), Open Graph обложка `1200×630` (`site/og-cover.png`) + `twitter:card="summary_large_image"` для крупного превью в Telegram, кнопки копирования и пересылки.
    - **Оффлайн-режим**: чистый `@media print` для сохранения в PDF (с автоматическим раскрытием всех 10 инструкций) и генерация автономного файла `vosstanie-pamyatka-offline.html` (< 25 КБ).
 
-## Подключение домена `vosstanie.com` (Namecheap → GitHub Pages)
+## Размещение и домен `vosstanie.com`
 
-В панели DNS Namecheap для `vosstanie.com` прописать записи:
-- `A` `@` → `185.199.108.153`
-- `A` `@` → `185.199.109.153`
-- `A` `@` → `185.199.110.153`
-- `A` `@` → `185.199.111.153`
-- `CNAME` `www` → `2dog111.github.io.`
+- **Боевой сервер:** `mscan` (`193.180.208.98`, Дания / Webdock)
+  - Каталог статики: `/var/www/vosstanie.com` (хранится только текущая боевая версия).
+  - Конфиг Caddy: `/etc/caddy/sites-enabled/vosstanie.com.caddy` (копия в [deploy/vosstanie.com.caddy](deploy/vosstanie.com.caddy)).
+  - Обновление на сервере: `./deploy/deploy.sh`
+- **Зеркало на GitHub Pages:** https://2dog111.github.io/vosstanie.com/ (`.github/workflows/pages.yml`).
 
-После обновления DNS добавить файл `site/CNAME` со строкой `vosstanie.com` и включить **Enforce HTTPS** в настройках GitHub Pages репозитория.
+### DNS в Namecheap для `vosstanie.com` → сервер `mscan`
+
+В панели DNS Namecheap прописать:
+- `A` `@` → `193.180.208.98`
+- `A` `www` → `193.180.208.98` (или `CNAME` `www` → `vosstanie.com.`)
+
+После обновления DNS Caddy на `mscan` автоматически выпустит TLS-сертификат Let's Encrypt и откроет `https://vosstanie.com` (с 301/308 редиректом с `www.vosstanie.com`).
 
 ## Генерация графики и проверка
 
